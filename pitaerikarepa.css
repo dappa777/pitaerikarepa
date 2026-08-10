@@ -1,0 +1,12 @@
+body{
+    text-align:center;
+    font-family:Arial;
+    background:#f0f8ff;
+}
+
+#coin{
+    font-size:80px;
+    border:none;
+    background:none;
+    cursor:pointer;
+}
